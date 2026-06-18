@@ -11,7 +11,7 @@ CREATE TABLE Users (
   CONSTRAINT chk_role CHECK (role IN ('Ticket Manager', 'Football Fan'))
 );
 
-drop table Users
+
 CREATE TABLE Matches (
   match_id INT PRIMARY KEY,
   fixture VARCHAR(150),
@@ -27,7 +27,7 @@ CREATE TABLE Matches (
   )
 );
 
-drop table Matches
+
   
 CREATE TABLE Bookings (
   booking_id INT PRIMARY KEY,
@@ -40,7 +40,7 @@ CREATE TABLE Bookings (
   total_cost DECIMAL(10, 2) CHECK (total_cost > 0)
 );
 
-drop table Bookings
+
 -- =========================
 --  INSERT DATA INTO USERS
 -- =========================
